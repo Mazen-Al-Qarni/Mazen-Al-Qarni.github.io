@@ -18,7 +18,7 @@
 <meta name="description" content="Mazen Alqarni, Data Analyst in Riyadh. PL-300 certified Power BI developer: HR, recruitment and retail dashboards.">
 <style>
 :root{
-  --bg:#030716; --ink:#F2F6FC; --mut:rgba(235,242,255,.62); --faint:rgba(235,242,255,.38);
+  --bg:#040818; --ink:#F2F6FC; --mut:rgba(235,242,255,.62); --faint:rgba(235,242,255,.38);
   --acc:#38C9E6; --acc2:#2F62D6; --vio:#5B55C9;
   --glass:rgba(255,255,255,.075); --glass2:rgba(255,255,255,.12);
   --stroke:rgba(255,255,255,.16); --hi:rgba(255,255,255,.28);
@@ -32,11 +32,11 @@ a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 
 /* ---------- living wallpaper ---------- */
-.wall{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(120% 80% at 50% 0%,#0A1430 0%,var(--bg) 60%)}
+.wall{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(90% 70% at 90% 0%,#0A1B44 0%,var(--bg) 55%)}
 .orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.6;animation:float 22s ease-in-out infinite}
-.o1{width:520px;height:520px;background:#123A8C;top:-120px;right:-80px}
-.o2{width:440px;height:440px;background:#0D4F6B;top:38%;left:-140px;animation-delay:-7s;opacity:.5}
-.o3{width:380px;height:380px;background:#1E2466;bottom:-120px;right:18%;animation-delay:-13s;opacity:.55}
+.o1{width:520px;height:520px;background:#0B2360;top:-120px;right:-80px}
+.o2{width:440px;height:440px;background:#082B40;top:38%;left:-140px;animation-delay:-7s;opacity:.3}
+.o3{width:380px;height:380px;background:#0E1A48;bottom:-120px;right:18%;animation-delay:-13s;opacity:.35}
 @keyframes float{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(40px,30px) scale(1.08)}66%{transform:translate(-30px,20px) scale(.95)}}
 
 /* ---------- liquid glass ---------- */
@@ -110,20 +110,6 @@ section{padding:48px 0}
 h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.03em;margin:6px 0 10px}
 .sub{color:var(--mut);max-width:620px}
 
-/* ask me */
-.ask{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px;margin-top:28px}
-.chips{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:22px}
-.chip{padding:11px 16px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid var(--stroke);font-size:14.5px;transition:.2s;text-align:left}
-.chip:hover,.chip.on{background:rgba(47,213,240,.18);border-color:rgba(47,213,240,.5)}
-.chat{padding:22px;min-height:340px;display:flex;flex-direction:column;gap:12px}
-.bub{max-width:86%;padding:12px 16px;border-radius:20px;font-size:15px;animation:pop .35s ease}
-.bub.q{align-self:flex-end;background:linear-gradient(135deg,#2F62D6,#1F44A8);border-bottom-right-radius:6px}
-.bub.a{align-self:flex-start;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.12);border-bottom-left-radius:6px}
-.dots span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:var(--mut);animation:dot 1.2s infinite}
-.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
-@keyframes dot{0%,80%,100%{opacity:.3;transform:translateY(0)}40%{opacity:1;transform:translateY(-4px)}}
-@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
-
 /* projects */
 .seg{display:inline-flex;padding:4px;border-radius:14px;margin:24px 0 22px;gap:2px}
 .seg button{padding:8px 16px;border-radius:11px;font-size:14px;color:var(--mut);transition:.25s}
@@ -189,10 +175,16 @@ h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.03em;margin:6px 0 10px}
 .box{padding:24px}
 .tl{position:relative;padding-left:26px;display:grid;gap:20px;margin-top:8px}
 .tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--acc),transparent)}
-.tl div{position:relative}
+.tl div{position:relative;min-width:0}
 .tl div::before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
 .tl small{color:var(--acc);font-size:12.5px;font-weight:600}
 .tl b{display:block;font-size:16px}.tl p{color:var(--mut);font-size:14px}
+.tlg{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.tlg::-webkit-scrollbar{display:none}
+.tlg button{position:relative;flex:none;width:104px;height:74px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.16);padding:0;background:#0b1430;cursor:zoom-in;transition:transform .2s}
+.tlg button:hover{transform:translateY(-2px)}
+.tlg img{width:100%;height:100%;object-fit:cover;display:block}
+.tlg i{position:absolute;left:6px;bottom:6px;font-style:normal;font-size:10.5px;font-weight:600;padding:2px 7px;border-radius:99px;background:rgba(3,7,22,.78);color:#fff;white-space:nowrap}
 .sk h4{font-size:14px;color:var(--mut);font-weight:600;margin:14px 0 9px}.sk h4:first-child{margin-top:4px}
 .sk .tags .tag{background:rgba(255,255,255,.07);border-color:var(--stroke);color:var(--ink);font-size:14px;padding:8px 13px}
 
@@ -211,7 +203,7 @@ footer{color:var(--faint);font-size:13px;text-align:center;padding:30px 0 50px}
   .grid{grid-template-columns:1fr}
   .hero{padding-top:100px;min-height:0;padding-bottom:8px}
   section{padding:32px 0}
-  .chat{min-height:200px}
+
   nav a{padding:12px 10px;font-size:13px}
   .sheet{padding:12px 18px 26px}
 }
@@ -222,7 +214,7 @@ footer{color:var(--faint);font-size:13px;text-align:center;padding:30px 0 50px}
 <div class="wall"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
 
 <nav class="glass" id="nav">
-  <a href="#home" class="on">Home</a><a href="#work">Projects</a><a href="#ask">About</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+  <a href="#home" class="on">Home</a><a href="#work">Projects</a><a href="#contact">Contact</a>
 </nav>
 
 <main class="wrap">
@@ -233,7 +225,7 @@ footer{color:var(--faint);font-size:13px;text-align:center;padding:30px 0 50px}
       <p class="type">I build <b id="tw"></b><span class="caret"></span></p>
       <div class="cta">
         <a class="btn p" href="#work">See my projects</a>
-        <a class="btn g" href="#ask">Ask about me</a>
+        <a class="btn g" href="#contact">Get in touch</a>
       </div>
     </div>
     <aside class="glass me reveal">
@@ -245,7 +237,7 @@ footer{color:var(--faint);font-size:13px;text-align:center;padding:30px 0 50px}
       <div class="me-body">
         <div class="av"><img src="img/me.jpg" alt="Mazen Alqarni"></div>
         <h3>Mazen Alqarni</h3>
-        <p class="hl">Data Analyst | Power BI (PL-300) | Excel (MOS) | Business Intelligence | Data Visualization | KPI Dashboards | English Language &amp; Literature</p>
+        <p class="hl">Data Analyst | HR &amp; Sales Analytics | Power BI, DAX, Power Query | SQL | PL-300 Certified</p>
         <p class="uni">Prince Sattam bin Abdulaziz University</p>
         <p class="meta">Riyadh, Saudi Arabia</p>
         <span class="otw"><span class="live"></span>Open to Data Analyst roles</span>
@@ -267,43 +259,17 @@ footer{color:var(--faint);font-size:13px;text-align:center;padding:30px 0 50px}
     <div class="grid" id="grid"></div>
   </section>
 
-  <!-- ASK -->
-  <section id="ask" class="reveal">
-    <span class="eyebrow">About</span>
-    <h2>Ask me anything.</h2>
-    <p class="sub">Pick a question, and I’ll answer it like I would in an interview.</p>
-    <div class="ask">
-      <div class="glass chips" id="chips"></div>
-      <div class="glass chat" id="chat"><div class="bub a">Hi! I’m Mazen, a Data Analyst in Riyadh. Tap a question to get to know me. 👋</div></div>
-    </div>
-  </section>
-
-  <!-- JOURNEY -->
-  <section id="journey">
-    <div class="reveal"><span class="eyebrow">Journey</span><h2>Experience &amp; certifications.</h2></div>
-    <div class="one">
-      <div class="glass box reveal">
-        <div class="tl">
-          <div><small>Nov 2026</small><b>Power BI Lecturer · King Saud University</b><p>PL-300 Preparation Course, Miras Program. Contributed 145 hours: first trained students to use Power BI hands-on (Power Query, data modeling, DAX and report design), then prepared them for the Microsoft PL-300 certification exam. Prepared daily quizzes, a theory exam and a final project, and graded the students’ work.</p></div>
-          <div><small>Sep 2026</small><b>Microsoft Certified: Power BI Data Analyst Associate</b><p>Earned after completing the Certified Data Analyst (PL-300) training course, Investment Academy, TVTC (Apr 2026).</p></div>
-          <div><small>Feb 2026</small><b>Microsoft Office Specialist: Excel 2019 Associate</b><p>Earned after completing the Microsoft Office Specialist (MOS) training course, Modern Studies Institute, TVTC (Nov 2025).</p></div>
-          <div><small>2020 – 2025</small><b>B.A. English Language &amp; Literature</b><p>Prince Sattam bin Abdulaziz University. Graduation project: translated a book from English to Arabic. It’s why my reports read clearly.</p></div>
-        </div>
-      </div>
-        </div>
-  </section>
-
   <!-- CONTACT -->
   <section id="contact" class="reveal">
     <div class="glass contact">
       <div><span class="eyebrow">Contact</span><h2>Get in touch.</h2><p class="sub">Open to Data Analyst and BI roles in Riyadh.</p></div>
       <div class="cta" style="margin:0">
         <button class="btn p" id="copy">Copy email</button>
-        <a class="btn g" href="https://www.linkedin.com/in/mazen-alqarni-" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn g" href="https://www.linkedin.com/in/mazen-alqarni8" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
   </section>
-  <footer>© 2026 Mazen Alqarni · Dashboards use synthetic data built for learning and portfolio purposes.</footer>
+  <footer>© 2026 Mazen Alqarni · Dashboards use simulated data built for learning and portfolio purposes.</footer>
 </main>
 
 <div class="scrim" id="scrim"></div>
@@ -313,10 +279,10 @@ footer{color:var(--faint);font-size:13px;text-align:center;padding:30px 0 50px}
 
 <script>
 /* ===== Edit here: your links ===== */
-const EMAIL = "mn.qarni8@gmail.com";
+const EMAIL = "mazen.alqarni.888@gmail.com";
 const PROJECTS = [
  { id:"ta", cat:"hr", isNew:true, img:"img/ta.jpg",
-   title:"KSA HR Talent Acquisition",
+   title:"KSA Talent Acquisition Analytics Dashboard",
    blurb:"Where do we lose candidates, how fast do we hire, and are we meeting Saudization targets?",
    kpis:[["728","hires (+19%)"],["29","days to hire"],["63%","Saudization"]],
    live:"https://app.powerbi.com/view?r=eyJrIjoiYjAyZWZhOGEtYWU3OS00ODFmLTllZWUtNWJlMGQ3MjJlZmNjIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9",
@@ -325,25 +291,26 @@ const PROJECTS = [
           "Employee referrals keep 87% of hires after a year; recruitment agencies keep 47%.",
           "Time to hire fell from 41 days (2022) to 29 days (2025), inside the 30-day target."],
    built:["Star schema: two fact tables (applications and recruitment costs), four dimensions, and two disconnected tables for funnel stages and yearly targets.",
-          "DAX for funnel conversion, Saudization vs target, 1-year retention and year-over-year labels."],
-   data:"64,990 applications · 8 tables · 2022–2025 · synthetic",
+          "25 DAX measures for funnel conversion, Saudization vs target, 1-year retention and year-over-year labels."],
+   data:"64,990 applications · 8 tables · 2022–2025 · simulated data",
    challenge:["The “overall” retention figure ignored the hiring-source filter, so one selection showed 75% when the true figure was 60%. I traced it to a REMOVEFILTERS in the measure and let the visual’s own filters apply.",
               "2022 has no prior year, so the comparison arrows were misleading. They now read “No prior-year data”."],
    dax:["CALCULATE","COUNTROWS","SUM","AVERAGE","DIVIDE","KEEPFILTERS","REMOVEFILTERS","FILTER","SELECTEDVALUE","LOOKUPVALUE","SAMEPERIODLASTYEAR","MAX"],
    gallery:[{label:"Data model",src:"img/ta_model.png",bg:"#E6E6E6"}],
    tags:["Power BI","DAX"] },
  { id:"hr", cat:"hr", img:"img/hr.jpg",
-   title:"KSA HR Analytics & Saudization",
+   title:"KSA HR & Saudization Analytics Dashboard",
    blurb:"Is the workforce meeting Saudization targets, and why do people leave?",
    kpis:[["41.8%","Saudization"],["13.2%","attrition"],["2,133","headcount"]],
    live:"https://app.powerbi.com/view?r=eyJrIjoiMTM2YWI3YzUtY2FlOC00NGNiLWI5NDYtOGNiM2M3YzVlYzg1IiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9", github:"https://github.com/Mazen-Al-Qarni/KSA-HR-Saudization-Dashboard",
    found:["Saudization was 41.8% vs a 45% target, a gap of 68 employees.",
           "Saudis hold 23% of leadership roles but 53% of entry roles.",
           "41% of leavers quit within their first year."],
-   built:["Cleaned raw HR data in Power Query: removed duplicates, trimmed and cleaned text, standardised inconsistent spellings across 25 replace steps, fixed capitalisation, and added four custom columns, including one that labels missing exit reasons as “Not specified”.",
-          "Star schema with DAX for headcount, attrition, Saudization gaps and YoY comparisons.",
+   built:["Cleaned raw HR data in Power Query: removed duplicates, trimmed and cleaned text, standardized inconsistent spellings across 25 replace steps, fixed capitalization, and added four custom columns, including one that labels missing exit reasons as “Not specified”.",
+          "Star schema: one fact table, four dimensions and a Saudization targets table.",
+          "18 DAX measures for headcount, attrition, Saudization gaps and year-over-year comparisons.",
           "Glass-style report with a reset button."],
-   data:"2,133 employees in 2025 · 2022–2025 · synthetic",
+   data:"2,133 employees in 2025 · 2022–2025 · simulated data",
    challenge:["Filtering on Non-Saudi made the new-hires card show 109%, because the Saudi count overrode the nationality filter. I wrapped it in KEEPFILTERS so the slicer and the measure agree.",
               "When a filter left no Saudi hires, the card went blank instead of showing 0%. I made the measure return zero, so an empty result reads as a real number.",
               "Hires and exits fall on different dates. Hires use the active link to the hire date; for exits I added an inactive link on the exit date and switched it on with USERELATIONSHIP, so each exit counts in the month it happened."],
@@ -351,25 +318,26 @@ const PROJECTS = [
    gallery:[{label:"Data model",src:"img/hr_model.png",bg:"#E6E6E6"},{label:"Power Query",src:"img/hr_pq.jpg",bg:"#F3F2F1"}],
    tags:["Power BI","Power Query","DAX"] },
  { id:"retail", cat:"sales", img:"img/retail.jpg",
-   title:"KSA Retail Sales Performance",
+   title:"KSA Retail Sales Analytics Dashboard",
    blurb:"How did 2025 sales perform against target, and what do Saudi seasons do to revenue?",
    kpis:[["SAR 45.8M","revenue (+20.9%)"],["103%","of target"],["2.7x","White Friday"]],
    live:"https://app.powerbi.com/view?r=eyJrIjoiNDE5ZWY2YzctMTNmYy00NWEwLWEzOTctYTRmNzVkZjBmYWVhIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9", github:"",
    found:["Revenue reached SAR 45.8M in 2025 (+20.9% YoY), 103.3% of target.",
           "Daily revenue is 2.7x higher during White Friday; daily orders rise 41% in Ramadan.",
           "Online is 60% of orders."],
-   built:["100,000 orders across Saudi regions, 2022–2025.",
+   built:["Prepared the data in Power Query: set data types for all seven tables and shortened month names for the charts.",
           "Star schema with two fact tables, five dimensions and a custom Saudi seasonal calendar.",
+          "16 DAX measures for revenue, profit, target achievement and year-over-year growth.",
           "Top N, conditional formatting, seasonal tooltips and reset bookmarks."],
-   data:"100,000 orders · 2 fact tables · 5 dimensions · 2022–2025 · synthetic",
+   data:"100,000 orders · 2 fact tables · 5 dimensions · 2022–2025 · simulated data",
    challenge:["Revenue, profit and order counts exclude cancelled orders (CALCULATE with an OrderStatus filter), so every total reflects completed sales only.",
-              "The same sales channel was recorded two ways (“WhatsApp Orders” and “WhatsApp”). I standardised it in Power Query so channel shares add up correctly.",
+              "The same sales channel was recorded two ways (“WhatsApp Orders” and “WhatsApp”). I standardized it in Power Query so channel shares add up correctly.",
               "Monthly targets sit in their own fact table, linked to the same date and region tables as sales, so actual vs target follows every filter."],
    dax:["CALCULATE","SUM","COUNTROWS","DIVIDE","SAMEPERIODLASTYEAR"],
    gallery:[{label:"Data model",src:"img/retail_model.png",bg:"#E6E6E6"},{label:"Power Query",src:"img/retail_pq.jpg",bg:"#F3F2F1"},{label:"Tooltip",src:"img/retail_tooltip.jpg",bg:"#0B1238"}],
    tags:["Power BI","Power Query","DAX"] },
  { id:"sales", cat:"sales", img:"img/sales.jpg",
-   title:"Sales & Customer Analytics",
+   title:"Sales & Customer Analytics Dashboard",
    blurb:"Which channels, customers and products drive revenue?",
    kpis:[["93.3%","online revenue"],["SAR 49M","loyal customers"],["54%","high ratings"]],
    live:"https://app.powerbi.com/view?r=eyJrIjoiOTY4NDBiYjUtMDBlZC00YjhjLThlZWEtZmJlYjBjNDA2MDgwIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9", github:"",
@@ -378,21 +346,10 @@ const PROJECTS = [
           "December is the peak month, followed by July."],
    built:["Cleaned the raw sales data in Power Query: set data types, removed unused columns, blank rows and duplicates.",
           "City-level map, dynamic slicers, animated icons and reset bookmarks."],
-   data:"Single table · synthetic training-course data",
+   data:"Single table · simulated training-course data",
    gallery:[{label:"Power Query",src:"img/sales_pq.jpg",bg:"#F3F2F1"}],
    tags:["Power BI","Power Query"] }
 ];
-const QA = [
- ["Who are you, in one line?","A PL-300 certified Data Analyst in Riyadh who builds Power BI dashboards that start from a business question and end with a clear finding."],
- ["What’s your strongest project?","HR Analytics & Saudization. It shows where a company stands on Saudization: 41.8% against a 45% target, 68 Saudis short. It also shows where the gap sits: Saudis hold 23% of leadership roles but 53% of entry roles, and 41% of leavers quit in their first year. I cleaned the raw HR data in Power Query myself before modeling it."],
- ["Why HR and Saudization?","Because Saudization affects every company in the Kingdom: Nitaqat status shapes hiring, visas and growth. I wanted to build dashboards that answer the questions HR teams face every day: are we on target, where is the gap, and why are people leaving?"],
- ["Why sales and Saudi seasons?","Because Saudi retail runs on its own calendar: Ramadan and White Friday move sales more than any normal month. I wanted a dashboard that answers what sales teams ask every week: are we on target, which region and category lead, and how much does each season really add? In my project, White Friday brought 2.7x the daily revenue and Ramadan 41% more daily orders."],
- ["What did you teach at KSU?","Power BI in the Miras Program at King Saud University. I contributed 145 hours: first teaching students how to use Power BI hands-on (Power Query, data modeling, DAX and reports), then preparing them for the PL-300 exam. I also prepared the daily quizzes, a theory exam and the final project, and graded the students’ work."],
- ["You studied English. How did you get here?","Literature taught me to read closely and explain clearly; for my graduation project I translated a whole book from English to Arabic. Then I added Excel (MOS) and Power BI (PL-300), and went on to teach Power BI at King Saud University: first how to use it hands-on, then preparing students for the PL-300 exam."],
- ["Why Power BI?","It covers the whole path: Power Query to clean the data, a star schema to model it, DAX to measure it, and a report people actually use. I like owning all of it."],
- ["Is the data real?","No. All four dashboards use synthetic data. I generated the datasets for three of them, designed to behave like real Saudi company data; Sales & Customer uses a dataset from a training course."]
-];
-
 /* typewriter */
 const words=["Power BI dashboards.","DAX measures that hold up.","HR & Saudization analytics.","stories from messy data."];
 const tw=document.getElementById("tw");let wi=0,ci=0,del=false;
@@ -411,17 +368,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 const navLinks=[...document.querySelectorAll("nav a")];
 const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){navLinks.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}}),{rootMargin:"-45% 0px -50% 0px"});
-["home","ask","work","journey","contact"].forEach(id=>so.observe(document.getElementById(id)));
-
-/* ask me */
-const chips=document.getElementById("chips"),chat=document.getElementById("chat");
-QA.forEach(([q,a])=>{const b=document.createElement("button");b.className="chip";b.textContent=q;
- b.onclick=()=>{chips.querySelectorAll(".chip").forEach(c=>c.classList.remove("on"));b.classList.add("on");
-  chat.innerHTML="";const qb=document.createElement("div");qb.className="bub q";qb.textContent=q;chat.append(qb);
-  const t=document.createElement("div");t.className="bub a dots";t.innerHTML="<span></span><span></span><span></span>";
-  setTimeout(()=>chat.append(t),250);
-  setTimeout(()=>{t.className="bub a";t.textContent=a},1100)};
- chips.append(b)});
+["home","work","contact"].forEach(id=>so.observe(document.getElementById(id)));
 
 /* projects */
 const grid=document.getElementById("grid");
@@ -443,7 +390,7 @@ function openSheet(p){
    ${p.live?`<a class="btn p" href="${p.live}" target="_blank" rel="noopener">View live dashboard ↗</a>`:""}
  </div>
  ${p.data?`<p class="data">${p.data}</p>`:""}
- <div class="cols"><div><h4>What I found</h4><ul>${p.found.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+ <div class="cols"><div><h4>What the dashboard showed (simulated data)</h4><ul>${p.found.map(x=>`<li>${x}</li>`).join("")}</ul></div>
  <div><h4>How I built it</h4><ul>${p.built.map(x=>`<li>${x}</li>`).join("")}</ul><h4 style="margin-top:18px">Tools</h4><div class="tags">${p.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>
  ${p.dax?`<h4 style="margin-top:18px">DAX functions used</h4><div class="tags">${p.dax.map(f=>`<span class="tag fn">${f}</span>`).join("")}</div>`:""}</div></div>
  ${p.challenge||p.recommend?`<div class="${p.challenge&&p.recommend?"cols":""}" style="margin-top:24px">
@@ -475,6 +422,7 @@ function openLB(src,bg){lbImg.style.background=bg;lbScale=1;lbImg.onload=()=>{lb
  if(lbImg.complete&&lbImg.naturalWidth){lbFit();lbImg.style.width=lbBase+"px"}
  lb.classList.add("on");lbWrap.scrollTop=0;lbWrap.scrollLeft=0}
 function closeLB(){lb.classList.remove("on")}
+
 document.getElementById("lbX").onclick=closeLB;
 let pinch=null,lastTap=0;
 lbWrap.addEventListener("touchstart",e=>{
